@@ -23,10 +23,15 @@
             </form>
 
             {{-- KELAS: tombol ini akan mengarah ke route admin.products.create --}}
-            <button class="btn btn-brand" type="button" disabled title="Dibuat pada praktikum CRUD">
+            <button class="btn btn-brand" type="button" title="Dibuat pada praktikum CRUD">
                 <i class="bi bi-plus-lg me-1"></i>Tambah produk
             </button>
         </div>
+        
+<a href="{{ route('admin.products.create') }}" class="btn btn-brand">
+    <i class="bi bi-plus-lg me-1"></i>Tambah produk
+</a>
+
 
         <div class="table-responsive">
             <table class="table table-admin table-hover mb-0">
