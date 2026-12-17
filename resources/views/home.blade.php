@@ -1,3 +1,4 @@
+
 @extends('layouts.app')
 
 @section('title', 'Beranda')
@@ -174,8 +175,7 @@
         @empty
             <div class="col-12">
                 <div class="alert alert-info mb-0">
-                    Belum ada produk unggulan. Jalankan
-                    <code>php artisan migrate --seed</code>.
+                    Belum ada produk unggulan.
                 </div>
             </div>
         @endforelse

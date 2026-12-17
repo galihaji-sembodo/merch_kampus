@@ -8,9 +8,6 @@ use Illuminate\Support\Str;
 
 class Product extends Model
 {
-    /**
-     * Daftar kolom yang boleh diisi melalui Product::create().
-     */
     protected $fillable = [
         'name',
         'slug',
@@ -21,9 +18,6 @@ class Product extends Model
         'is_featured',
     ];
 
-    /**
-     * Daftar kategori beserta ikon Bootstrap Icons-nya.
-     */
     public const CATEGORIES = [
         'Pakaian' => 'bi-bag',
         'Aksesoris' => 'bi-watch',
@@ -31,14 +25,8 @@ class Product extends Model
         'Drinkware' => 'bi-cup-hot',
     ];
 
-    /**
-     * Batas stok yang dianggap menipis.
-     */
     public const LOW_STOCK = 5;
 
-    /**
-     * Inisial nama produk (dipakai pada thumbnail).
-     */
     protected function initials(): Attribute
     {
         return Attribute::get(
